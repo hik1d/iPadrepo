@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alex Doe · Personal Webpage</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero" id="top">
+    <div class="container hero__content">
+      <div class="hero__copy">
+        <p class="eyebrow">Hello, I'm</p>
+        <h1>Alex Doe</h1>
+        <p class="subtitle">Product-minded software engineer crafting delightful digital experiences.</p>
+        <div class="hero__actions">
+          <a class="btn" href="#projects">View my work</a>
+          <a class="btn btn--ghost" href="#contact">Get in touch</a>
+        </div>
+      </div>
+      <div class="hero__image" aria-hidden="true">
+        <div class="portrait" title="Illustration of Alex Doe"></div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section" id="about" data-observe>
+      <div class="container">
+        <h2>About</h2>
+        <p>
+          I’m a full-stack engineer who loves bridging the gap between design and engineering. I currently build tools that
+          help small businesses thrive online, and I’m always experimenting with ways to make the web more human.
+        </p>
+        <p>
+          Outside of code you’ll find me exploring new coffee spots, sketching interfaces, and learning to play jazz piano.
+        </p>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="projects" data-observe>
+      <div class="container">
+        <h2>Projects</h2>
+        <div class="project-grid">
+          <article class="card" data-observe>
+            <h3>Neighborly</h3>
+            <p>
+              A hyperlocal community app connecting neighbors through shared interests, resources, and events with real-time chat
+              and map-based discovery.
+            </p>
+            <a href="https://example.com/neighborly" class="card__link" target="_blank" rel="noopener">Read case study</a>
+          </article>
+          <article class="card" data-observe>
+            <h3>Palette</h3>
+            <p>
+              A collaborative design system manager that keeps product teams in sync by syncing tokens across codebases and design
+              tools.
+            </p>
+            <a href="https://example.com/palette" class="card__link" target="_blank" rel="noopener">See prototype</a>
+          </article>
+          <article class="card" data-observe>
+            <h3>Field Notes</h3>
+            <p>
+              A travel journaling experience that pairs photos with location-aware stories, built with offline-first
+              architecture.
+            </p>
+            <a href="https://example.com/fieldnotes" class="card__link" target="_blank" rel="noopener">Explore stories</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="timeline" data-observe>
+      <div class="container">
+        <h2>Timeline</h2>
+        <ol class="timeline">
+          <li data-observe>
+            <span class="timeline__date">2024 — Present</span>
+            <div>
+              <h3>Lead Engineer · StudioNova</h3>
+              <p>Guiding a multi-disciplinary team to ship accessible web apps for creative professionals.</p>
+            </div>
+          </li>
+          <li data-observe>
+            <span class="timeline__date">2021 — 2024</span>
+            <div>
+              <h3>Senior Front-end Engineer · BrightLoop</h3>
+              <p>Architected a design system and modernized the front-end platform to React Server Components.</p>
+            </div>
+          </li>
+          <li data-observe>
+            <span class="timeline__date">2018 — 2021</span>
+            <div>
+              <h3>Product Engineer · StartCo</h3>
+              <p>Built and iterated on core product features, focusing on growth experiments and onboarding funnels.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="contact" data-observe>
+      <div class="container">
+        <h2>Let's Connect</h2>
+        <p>
+          I’m always excited to hear about new ideas, collaborations, and interesting opportunities. Drop me a line and I’ll get
+          back to you soon!
+        </p>
+        <div class="contact-options">
+          <a class="contact-options__item" data-observe href="mailto:alex@example.com">alex@example.com</a>
+          <a class="contact-options__item" data-observe href="https://www.linkedin.com" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="contact-options__item" data-observe href="https://github.com" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__content">
+      <span>&copy; <span id="year"></span> Alex Doe. Built with curiosity and care.</span>
+      <a href="#top" class="back-to-top" aria-label="Back to top">Back to top</a>
+    </div>
+  </footer>
+  <script src="script.js" defer></script>
+</body>
+</html>
